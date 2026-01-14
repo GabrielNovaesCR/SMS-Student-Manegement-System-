@@ -1,0 +1,59 @@
+{
+    "alunos": [
+        {
+            "id": 1,
+            "nome": "Gabriel",
+            "data_nascimento": "06/08/2005"
+        },
+        {
+            "id": 2,
+            "nome": "Bruno",
+            "data_nascimento": "04/07/2003"
+        }
+    ],
+    "disciplinas": [
+        {
+            "id": 1,
+            "nome": "Matemática",
+            "codigo": "0001"
+        },
+        {
+            "id": 2,
+            "nome": "Português",
+            "codigo": "0002"
+        },
+        {
+            "id": 3,
+            "nome": "Biologia",
+            "codigo": "0003"
+        },
+        {
+            "id": 4,
+            "nome": "Química",
+            "codigo": "0004"
+        }
+    ],
+    "boletins": [
+        {
+            "aluno_id": 1,
+            "disciplina_id": 1,
+            "nota1": 10.0,
+            "nota2": 10.0,
+            "media": 10.0
+        },
+        {
+            "aluno_id": 1,
+            "disciplina_id": 2,
+            "nota1": 10.0,
+            "nota2": 7.0,
+            "media": 8.5
+        },
+        {
+            "aluno_id": 1,
+            "disciplina_id": 3,
+            "nota1": 5.0,
+            "nota2": 5.0,
+            "media": 5.0
+        }
+    ]
+}
